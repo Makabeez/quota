@@ -1,0 +1,285 @@
+{
+    "skills": [
+        {
+            "agent": "Universal (Codex, Devin, Gemini CLI, OpenCode, Windsurf)",
+            "name": "amazon-bedrock",
+            "path": "/home/vps/.agents/skills/amazon-bedrock/SKILL.md"
+        },
+        {
+            "agent": "Universal (Codex, Devin, Gemini CLI, OpenCode, Windsurf)",
+            "name": "aws-ai-ml",
+            "path": "/home/vps/.agents/skills/aws-ai-ml/SKILL.md"
+        },
+        {
+            "agent": "Universal (Codex, Devin, Gemini CLI, OpenCode, Windsurf)",
+            "name": "aws-amplify",
+            "path": "/home/vps/.agents/skills/aws-amplify/SKILL.md"
+        },
+        {
+            "agent": "Universal (Codex, Devin, Gemini CLI, OpenCode, Windsurf)",
+            "name": "aws-app-monetization",
+            "path": "/home/vps/.agents/skills/aws-app-monetization/SKILL.md"
+        },
+        {
+            "agent": "Universal (Codex, Devin, Gemini CLI, OpenCode, Windsurf)",
+            "name": "aws-auth",
+            "path": "/home/vps/.agents/skills/aws-auth/SKILL.md"
+        },
+        {
+            "agent": "Universal (Codex, Devin, Gemini CLI, OpenCode, Windsurf)",
+            "name": "aws-billing-and-cost-management",
+            "path": "/home/vps/.agents/skills/aws-billing-and-cost-management/SKILL.md"
+        },
+        {
+            "agent": "Universal (Codex, Devin, Gemini CLI, OpenCode, Windsurf)",
+            "name": "aws-cdk-blocks",
+            "path": "/home/vps/.agents/skills/aws-cdk-blocks/SKILL.md"
+        },
+        {
+            "agent": "Universal (Codex, Devin, Gemini CLI, OpenCode, Windsurf)",
+            "name": "aws-cdk",
+            "path": "/home/vps/.agents/skills/aws-cdk/SKILL.md"
+        },
+        {
+            "agent": "Universal (Codex, Devin, Gemini CLI, OpenCode, Windsurf)",
+            "name": "aws-cloudformation",
+            "path": "/home/vps/.agents/skills/aws-cloudformation/SKILL.md"
+        },
+        {
+            "agent": "Universal (Codex, Devin, Gemini CLI, OpenCode, Windsurf)",
+            "name": "aws-compute",
+            "path": "/home/vps/.agents/skills/aws-compute/SKILL.md"
+        },
+        {
+            "agent": "Universal (Codex, Devin, Gemini CLI, OpenCode, Windsurf)",
+            "name": "aws-containers",
+            "path": "/home/vps/.agents/skills/aws-containers/SKILL.md"
+        },
+        {
+            "agent": "Universal (Codex, Devin, Gemini CLI, OpenCode, Windsurf)",
+            "name": "aws-database",
+            "path": "/home/vps/.agents/skills/aws-database/SKILL.md"
+        },
+        {
+            "agent": "Universal (Codex, Devin, Gemini CLI, OpenCode, Windsurf)",
+            "name": "aws-deployment",
+            "path": "/home/vps/.agents/skills/aws-deployment/SKILL.md"
+        },
+        {
+            "agent": "Universal (Codex, Devin, Gemini CLI, OpenCode, Windsurf)",
+            "name": "aws-iam",
+            "path": "/home/vps/.agents/skills/aws-iam/SKILL.md"
+        },
+        {
+            "agent": "Universal (Codex, Devin, Gemini CLI, OpenCode, Windsurf)",
+            "name": "aws-investigation",
+            "path": "/home/vps/.agents/skills/aws-investigation/SKILL.md"
+        },
+        {
+            "agent": "Universal (Codex, Devin, Gemini CLI, OpenCode, Windsurf)",
+            "name": "aws-messaging-and-streaming",
+            "path": "/home/vps/.agents/skills/aws-messaging-and-streaming/SKILL.md"
+        },
+        {
+            "agent": "Universal (Codex, Devin, Gemini CLI, OpenCode, Windsurf)",
+            "name": "aws-networking",
+            "path": "/home/vps/.agents/skills/aws-networking/SKILL.md"
+        },
+        {
+            "agent": "Universal (Codex, Devin, Gemini CLI, OpenCode, Windsurf)",
+            "name": "aws-observability",
+            "path": "/home/vps/.agents/skills/aws-observability/SKILL.md"
+        },
+        {
+            "agent": "Universal (Codex, Devin, Gemini CLI, OpenCode, Windsurf)",
+            "name": "aws-sdk-js-v3-usage",
+            "path": "/home/vps/.agents/skills/aws-sdk-js-v3-usage/SKILL.md"
+        },
+        {
+            "agent": "Universal (Codex, Devin, Gemini CLI, OpenCode, Windsurf)",
+            "name": "aws-sdk-python-usage",
+            "path": "/home/vps/.agents/skills/aws-sdk-python-usage/SKILL.md"
+        },
+        {
+            "agent": "Universal (Codex, Devin, Gemini CLI, OpenCode, Windsurf)",
+            "name": "aws-sdk-swift-usage",
+            "path": "/home/vps/.agents/skills/aws-sdk-swift-usage/SKILL.md"
+        },
+        {
+            "agent": "Universal (Codex, Devin, Gemini CLI, OpenCode, Windsurf)",
+            "name": "aws-security",
+            "path": "/home/vps/.agents/skills/aws-security/SKILL.md"
+        },
+        {
+            "agent": "Universal (Codex, Devin, Gemini CLI, OpenCode, Windsurf)",
+            "name": "aws-serverless",
+            "path": "/home/vps/.agents/skills/aws-serverless/SKILL.md"
+        },
+        {
+            "agent": "Universal (Codex, Devin, Gemini CLI, OpenCode, Windsurf)",
+            "name": "aws-storage",
+            "path": "/home/vps/.agents/skills/aws-storage/SKILL.md"
+        },
+        {
+            "agent": "Universal (Codex, Devin, Gemini CLI, OpenCode, Windsurf)",
+            "name": "aws-well-architected-review",
+            "path": "/home/vps/.agents/skills/aws-well-architected-review/SKILL.md"
+        },
+        {
+            "agent": "Universal (Codex, Devin, Gemini CLI, OpenCode, Windsurf)",
+            "name": "launch-with-aws",
+            "path": "/home/vps/.agents/skills/launch-with-aws/SKILL.md"
+        },
+        {
+            "agent": "Universal (Codex, Devin, Gemini CLI, OpenCode, Windsurf)",
+            "name": "ocr-document-processing-skill",
+            "path": "/home/vps/.agents/skills/ocr-document-processing-skill/SKILL.md"
+        },
+        {
+            "agent": "Universal (Codex, Devin, Gemini CLI, OpenCode, Windsurf)",
+            "name": "signing-in-to-aws",
+            "path": "/home/vps/.agents/skills/signing-in-to-aws/SKILL.md"
+        },
+        {
+            "agent": "Claude Code",
+            "name": "amazon-bedrock",
+            "path": "/home/vps/.claude/skills/amazon-bedrock/SKILL.md"
+        },
+        {
+            "agent": "Claude Code",
+            "name": "aws-ai-ml",
+            "path": "/home/vps/.claude/skills/aws-ai-ml/SKILL.md"
+        },
+        {
+            "agent": "Claude Code",
+            "name": "aws-amplify",
+            "path": "/home/vps/.claude/skills/aws-amplify/SKILL.md"
+        },
+        {
+            "agent": "Claude Code",
+            "name": "aws-app-monetization",
+            "path": "/home/vps/.claude/skills/aws-app-monetization/SKILL.md"
+        },
+        {
+            "agent": "Claude Code",
+            "name": "aws-auth",
+            "path": "/home/vps/.claude/skills/aws-auth/SKILL.md"
+        },
+        {
+            "agent": "Claude Code",
+            "name": "aws-billing-and-cost-management",
+            "path": "/home/vps/.claude/skills/aws-billing-and-cost-management/SKILL.md"
+        },
+        {
+            "agent": "Claude Code",
+            "name": "aws-cdk-blocks",
+            "path": "/home/vps/.claude/skills/aws-cdk-blocks/SKILL.md"
+        },
+        {
+            "agent": "Claude Code",
+            "name": "aws-cdk",
+            "path": "/home/vps/.claude/skills/aws-cdk/SKILL.md"
+        },
+        {
+            "agent": "Claude Code",
+            "name": "aws-cloudformation",
+            "path": "/home/vps/.claude/skills/aws-cloudformation/SKILL.md"
+        },
+        {
+            "agent": "Claude Code",
+            "name": "aws-compute",
+            "path": "/home/vps/.claude/skills/aws-compute/SKILL.md"
+        },
+        {
+            "agent": "Claude Code",
+            "name": "aws-containers",
+            "path": "/home/vps/.claude/skills/aws-containers/SKILL.md"
+        },
+        {
+            "agent": "Claude Code",
+            "name": "aws-database",
+            "path": "/home/vps/.claude/skills/aws-database/SKILL.md"
+        },
+        {
+            "agent": "Claude Code",
+            "name": "aws-deployment",
+            "path": "/home/vps/.claude/skills/aws-deployment/SKILL.md"
+        },
+        {
+            "agent": "Claude Code",
+            "name": "aws-iam",
+            "path": "/home/vps/.claude/skills/aws-iam/SKILL.md"
+        },
+        {
+            "agent": "Claude Code",
+            "name": "aws-investigation",
+            "path": "/home/vps/.claude/skills/aws-investigation/SKILL.md"
+        },
+        {
+            "agent": "Claude Code",
+            "name": "aws-messaging-and-streaming",
+            "path": "/home/vps/.claude/skills/aws-messaging-and-streaming/SKILL.md"
+        },
+        {
+            "agent": "Claude Code",
+            "name": "aws-networking",
+            "path": "/home/vps/.claude/skills/aws-networking/SKILL.md"
+        },
+        {
+            "agent": "Claude Code",
+            "name": "aws-observability",
+            "path": "/home/vps/.claude/skills/aws-observability/SKILL.md"
+        },
+        {
+            "agent": "Claude Code",
+            "name": "aws-sdk-js-v3-usage",
+            "path": "/home/vps/.claude/skills/aws-sdk-js-v3-usage/SKILL.md"
+        },
+        {
+            "agent": "Claude Code",
+            "name": "aws-sdk-python-usage",
+            "path": "/home/vps/.claude/skills/aws-sdk-python-usage/SKILL.md"
+        },
+        {
+            "agent": "Claude Code",
+            "name": "aws-sdk-swift-usage",
+            "path": "/home/vps/.claude/skills/aws-sdk-swift-usage/SKILL.md"
+        },
+        {
+            "agent": "Claude Code",
+            "name": "aws-security",
+            "path": "/home/vps/.claude/skills/aws-security/SKILL.md"
+        },
+        {
+            "agent": "Claude Code",
+            "name": "aws-serverless",
+            "path": "/home/vps/.claude/skills/aws-serverless/SKILL.md"
+        },
+        {
+            "agent": "Claude Code",
+            "name": "aws-storage",
+            "path": "/home/vps/.claude/skills/aws-storage/SKILL.md"
+        },
+        {
+            "agent": "Claude Code",
+            "name": "aws-well-architected-review",
+            "path": "/home/vps/.claude/skills/aws-well-architected-review/SKILL.md"
+        },
+        {
+            "agent": "Claude Code",
+            "name": "launch-with-aws",
+            "path": "/home/vps/.claude/skills/launch-with-aws/SKILL.md"
+        },
+        {
+            "agent": "Claude Code",
+            "name": "ocr-document-processing-skill",
+            "path": "/home/vps/.claude/skills/ocr-document-processing-skill/SKILL.md"
+        },
+        {
+            "agent": "Claude Code",
+            "name": "signing-in-to-aws",
+            "path": "/home/vps/.claude/skills/signing-in-to-aws/SKILL.md"
+        }
+    ]
+}
+
