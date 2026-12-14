@@ -8,5 +8,14 @@
     "install": "npm ci",
     "build": "npm run build",
     "output_directory": "dist"
+  },
+  "backend": {
+    "auth": {
+      "appName": "Quota",
+      "emailAndPassword": { "enabled": true }
+    },
+    "database": {
+      "maxBackendCapacityUnits": 1
+    }
   }
 }

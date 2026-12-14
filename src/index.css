@@ -465,6 +465,62 @@ input[type='range'] {
   color: var(--ink-soft);
 }
 
+/* Auth */
+.auth {
+  margin-bottom: calc(var(--space) * 3);
+  padding-bottom: calc(var(--space) * 3);
+  border-bottom: 1px solid var(--mist);
+}
+
+.auth h3 {
+  margin-bottom: calc(var(--space) * 0.5);
+}
+
+.auth-form {
+  display: grid;
+  gap: var(--space);
+  max-width: 28rem;
+}
+
+.auth-field {
+  display: grid;
+  grid-template-columns: 5.5rem 1fr;
+  align-items: center;
+  margin-bottom: 0;
+}
+
+.auth-field input {
+  border: 1px solid var(--mist);
+  background: var(--surface);
+  border-radius: var(--radius-control);
+  padding: 6px 10px;
+  width: 100%;
+}
+
+.auth-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space);
+  align-items: center;
+  margin-top: var(--space);
+}
+
+.auth-error {
+  color: var(--signal);
+}
+
+.auth-ended {
+  color: var(--signal);
+}
+
+.auth-migrate {
+  margin-top: calc(var(--space) * 1.5);
+  background: var(--surface);
+  border: 1px solid var(--mist);
+  border-radius: var(--radius-control);
+  padding: calc(var(--space) * 1.5);
+}
+
 /* Data */
 .field {
   display: inline-flex;
@@ -482,6 +538,14 @@ input[type='range'] {
 
 .confirm {
   font-size: var(--small);
+}
+
+.save-status {
+  color: var(--ink-soft);
+}
+
+.save-error {
+  color: var(--signal);
 }
 
 .error {

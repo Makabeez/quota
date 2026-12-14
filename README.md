@@ -13,6 +13,6 @@ npm install
 npm run dev
 ```
 
-Days are stored in your browser for now. Sign-in and the Postgres backend come with AWS Amplify.
+Guest mode keeps days in your browser. Sign in to sync them through an AWS Amplify Gen 3 backend (Postgres with row-level security).
 
 Not tax advice. MIT licence.
