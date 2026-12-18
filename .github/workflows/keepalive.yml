@@ -1,0 +1,48 @@
+name: keepalive
+
+on:
+  schedule:
+    - cron: '17 6 * * 1,4'      # Mondays and Thursdays 06:17 UTC
+  workflow_dispatch:
+
+permissions: {}                  # needs no GITHUB_TOKEN scopes
+
+concurrency:
+  group: keepalive
+  cancel-in-progress: false
+
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Sign in and read /rest/days
+        env:
+          API: ${{ secrets.QUOTA_PREVIEW_BACKEND_URL }}
+          KEY: ${{ secrets.QUOTA_PREVIEW_PUBLISHABLE_KEY }}
+          KA_EMAIL: ${{ secrets.QUOTA_KEEPALIVE_EMAIL }}
+          KA_PASSWORD: ${{ secrets.QUOTA_KEEPALIVE_PASSWORD }}
+        run: |
+          set -euo pipefail
+          for v in API KEY KA_EMAIL KA_PASSWORD; do
+            [ -n "${!v:-}" ] || { echo "::error::secret for $v is not set"; exit 1; }
+          done
+          ORIGIN=$(printf %s "$API" | sed -E 's#^(https://[^/]+).*#\1#')   # backend's own origin: always trusted
+          jar=$(mktemp); trap 'rm -f "$jar" body.json' EXIT
+
+          # 1. Sign in: session cookie goes into $jar
+          code=$(jq -n --arg e "$KA_EMAIL" --arg p "$KA_PASSWORD" '{email:$e,password:$p}' |
+            curl -sS -o /dev/null -w '%{http_code}' -c "$jar" -X POST "$API/auth/sign-in/email" \
+              -H "apikey: $KEY" -H "Origin: $ORIGIN" -H 'content-type: application/json' --data-binary @-)
+          [ "$code" = 200 ] || { echo "::error::sign-in HTTP $code (paused backend? run: aws amplifygen3 backend resume)"; exit 1; }
+
+          # 2. Exchange the cookie for a 15-minute JWT
+          JWT=$(curl -sS -f -b "$jar" -H "apikey: $KEY" -H "Origin: $ORIGIN" "$API/auth/token" | jq -r '.token // empty')
+          [ -n "$JWT" ] || { echo "::error::/auth/token returned no token"; exit 1; }
+          echo "::add-mask::$JWT"
+
+          # 3. The keep-awake read
+          code=$(curl -sS -o body.json -w '%{http_code}' "$API/rest/days?select=date&limit=1" \
+            -H "apikey: $KEY" -H "Authorization: Bearer $JWT")
+          [ "$code" = 200 ] || { echo "::error::/rest/days HTTP $code"; exit 1; }
+          echo "OK: /rest/days 200, $(jq length body.json) row(s) visible to the keepalive user"
